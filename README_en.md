@@ -1,13 +1,13 @@
 # The Palantir Impact: Ontology Strategy Connecting Data and AI
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Language](https://img.shields.io/badge/Language-English%20%7C%20Japanese-blue)](docs/)
+[![Language](https://img.shields.io/badge/Language-English%20%7C%20Japanese%20%7C%20Chinese-blue)](docs/)
 
 <p align="left">
   <img src="./assets/cover_design.png" width="90%">
 </p
 
-*他の言語で読む: [日本語](README.md)*
+*Read this in other languages: [日本語](README.md) | [简体中文](README_zh-CN.md)*
 
 ---
 
