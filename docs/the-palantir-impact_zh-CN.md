@@ -137,7 +137,7 @@ sequenceDiagram
     participant AIFDE as AI FDE
     participant Ontology as 本体论
     participant Admin as 审查者
-    
+
     User->>AIFDE: "根据新数据构建本体论"
     Note over AIFDE: 严格遵循用户现有权限
     AIFDE->>Ontology: 创建并构建工作分支
@@ -218,7 +218,7 @@ flowchart LR
         ODB[("对象数据库<br>(存储索引数据并协调编辑)")]
         OSS["OSS<br>(搜索、筛选、聚合、加载)"]
         ACT["Actions<br>(应用用户编辑和事务)"]
-        
+
         F -->|"建立索引"| ODB
         OMS -.->|"模式引用"| ODB
         ODB -->|"提供数据"| OSS
@@ -285,10 +285,10 @@ stateDiagram-v2
     Create_Working_Branch --> Change_on_Ontology: 测试并编辑模式
     Change_on_Ontology --> Submit_Proposal: 请求审查
     Submit_Proposal --> Under_Review: Approvals 应用
-    
+
     Under_Review --> Sent_Back: 驳回
     Sent_Back --> Change_on_Ontology
-    
+
     Under_Review --> Merge_to_Main: 批准
     Merge_to_Main --> [*]: 立即反映到企业系统
 ```
@@ -466,7 +466,7 @@ AI FDE 会严格遵循用户现有权限，并让用户选择向模型开放的�
 ```mermaid
 flowchart LR
     Start(("孤岛式旧有<br>IT 资产")) --> S1
-    
+
     subgraph Roadmap ["本体论实施步骤"]
         direction LR
         S1["1. 理解<br>结构与权限"] --> S2["2. 最小化<br>建模"]
@@ -474,7 +474,7 @@ flowchart LR
         S3 --> S4["4. 设计审计<br>与治理"]
         S4 --> S5["5. 与 AI 和应用<br>集成"]
     end
-    
+
     S5 --> Goal(("驱动业务的<br>持续运转引擎"))
 
     style Start fill:#eee,stroke:#999
