@@ -36,7 +36,7 @@
 
 你可以通过以下链接阅读本书全文。
 
-👉 **[阅读英文版全文（the-palantir-impact_en.md）](docs/the-palantir-impact_en.md)**
+👉 **阅读全文：**[简体中文版](docs/the-palantir-impact_zh-CN.md) | [English](docs/the-palantir-impact_en.md)
 
 ### 目录
 * **第一部分：问题与范式**
